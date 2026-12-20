@@ -1,0 +1,9 @@
+# dados brutos, intermediários e resultados não são versionados
+data/*
+!data/ans_coverage_lt1_uf.csv
+output/
+*.rds
+*.dbc
+.Rhistory
+.RData
+.Rproj.user/
